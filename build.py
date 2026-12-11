@@ -36,6 +36,7 @@ def affiliate_box():
         return ""
     items = "".join(
         f'<li><a href="{e(x["url"])}" rel="sponsored noopener" target="_blank">{e(x["name"])}</a>'
+        + (f'<img border="0" width="1" height="1" src="{e(x["pixel"])}" alt="">' if x.get("pixel") else "")
         + (f' <span class="small">{e(x.get("note", ""))}</span>' if x.get("note") else "") + "</li>" for x in a)
     return ('<aside class="card pr"><span class="tag">PR</span><h3 style="margin:.2em 0">スコアアップに使える学習サービス</h3>'
             f'<ul>{items}</ul><p class="small">※このボックスには広告（アフィリエイトリンク）を含みます。</p></aside>')

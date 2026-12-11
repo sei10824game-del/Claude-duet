@@ -8,6 +8,13 @@
   "adsense_client": "",
   "ga4_id": "",
   "search_console_verification": "",
-  "affiliates": [],
+  "affiliates": [
+    {
+      "name": "オンライン英語添削[アイディー]",
+      "url": "https://px.a8.net/svt/ejp?a8mat=4BIO5G+CWE4MQ+2KSK+5YZ76",
+      "pixel": "https://www18.a8.net/0.gif?a8mat=4BIO5G+CWE4MQ+2KSK+5YZ76",
+      "note": "ライティングの英文を添削してもらえるオンラインサービス"
+    }
+  ],
   "search_console_file": "google8bf74a62f7e39758.html"
 }
