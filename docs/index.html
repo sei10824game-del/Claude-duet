@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IELTSバンドスコア計算ツール（素点から自動換算）｜IELTSスコアラボ</title>
+<meta name="description" content="IELTSのリスニング・リーディングの正解数（40問中）からバンドを換算し、オーバーオールを自動計算する無料ツール。アカデミック／ジェネラル対応、四捨五入ルールも表示。">
+<link rel="canonical" href="https://sei10824game-del.github.io/ielts-tools/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IELTSバンドスコア計算ツール（素点から自動換算）｜IELTSスコアラボ">
+<meta property="og:description" content="IELTSのリスニング・リーディングの正解数（40問中）からバンドを換算し、オーバーオールを自動計算する無料ツール。アカデミック／ジェネラル対応、四捨五入ルールも表示。">
+<meta property="og:url" content="https://sei10824game-del.github.io/ielts-tools/">
+<meta property="og:site_name" content="IELTSスコアラボ">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "IELTSスコアラボ", "url": "https://sei10824game-del.github.io/ielts-tools/", "inLanguage": "ja"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "IELTSバンドスコア計算ツール", "description": "正解数からバンドとオーバーオールを計算", "url": "https://sei10824game-del.github.io/ielts-tools/index.html", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "IELTSのオーバーオールはどう計算しますか？", "acceptedAnswer": {"@type": "Answer", "text": "4技能のバンドの平均を0.5刻みに丸めます。平均の端数が.25なら次の.5へ、.75なら次の整数へ切り上げます。例えば6.5・6.5・5.0・7.0なら平均6.25でオーバーオール6.5です。"}}, {"@type": "Question", "name": "リスニングで30問正解するとバンドはいくつですか？", "acceptedAnswer": {"@type": "Answer", "text": "公式が示す平均的な目安では、40問中30問正解でバンド7.0です。23問で6.0、35問で8.0が目安です。"}}, {"@type": "Question", "name": "アカデミックとジェネラルでリーディングの換算は違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "違います。ジェネラル・トレーニングのほうが同じバンドに必要な正解数が多く、目安ではバンド6.0にアカデミックは23問、ジェネラルは30問程度が必要です。"}}]}</script>
+</head>
+<body data-page="calc">
+<header class="site"><div class="in"><a class="logo" href="index.html">IELTSスコアラボ</a><nav><a href="index.html">スコア計算</a><a href="target.html">目標逆算</a><a href="writing.html">ライティング語数</a><a href="speaking.html">スピーキング練習</a><a href="guide/index.html">解説記事</a></nav></div></header>
+<main>
+
+<h1>IELTSバンドスコア計算ツール</h1>
+<p class="lead">リスニングとリーディングは正解数（40問中）かバンドで、ライティングとスピーキングはバンドで入れると、オーバーオールを計算します。登録不要・無料です。</p>
+<div class="card">
+<div class="grid">
+<div><label for="lMode">リスニング</label><select id="lMode"><option value="raw">正解数で入力</option><option value="band">バンドで入力</option></select>
+<input id="lRaw" type="number" min="0" max="40" inputmode="numeric" placeholder="例: 28" value="28" style="margin-top:6px"><select id="lBand" style="margin-top:6px;display:none"></select></div>
+<div><label for="rMode">リーディング</label><select id="rMode"><option value="raw">正解数で入力</option><option value="band">バンドで入力</option></select>
+<input id="rRaw" type="number" min="0" max="40" inputmode="numeric" placeholder="例: 25" value="25" style="margin-top:6px"><select id="rBand" style="margin-top:6px;display:none"></select>
+<select id="rType" style="margin-top:6px"><option value="academic">アカデミック</option><option value="general">ジェネラル・トレーニング</option></select></div>
+<div><label for="wBand">ライティング</label><select id="wBand"></select></div>
+<div><label for="sBand">スピーキング</label><select id="sBand"></select></div>
+</div>
+<div id="calcOut" class="result" aria-live="polite"></div>
+</div>
+
+<h2>ほかの無料ツール</h2>
+<div class="tools">
+<a href="target.html"><strong>目標スコア逆算</strong>オーバーオール7.0に何問正解が必要か</a>
+<a href="writing.html"><strong>ライティング語数カウンター</strong>150語・250語の到達とタイマー</a>
+<a href="speaking.html"><strong>スピーキング Part 2 タイマー</strong>準備1分＋スピーチの練習</a>
+<a href="guide/band-score-table.html"><strong>換算表まとめ</strong>リスニング・リーディングの正解数とバンド</a>
+</div>
+<h2>よくある質問</h2>
+<details><summary>IELTSのオーバーオールはどう計算しますか？</summary><p>4技能のバンドの平均を0.5刻みに丸めます。平均の端数が.25なら次の.5へ、.75なら次の整数へ切り上げます。例えば6.5・6.5・5.0・7.0なら平均6.25でオーバーオール6.5です。</p></details><details><summary>リスニングで30問正解するとバンドはいくつですか？</summary><p>公式が示す平均的な目安では、40問中30問正解でバンド7.0です。23問で6.0、35問で8.0が目安です。</p></details><details><summary>アカデミックとジェネラルでリーディングの換算は違いますか？</summary><p>違います。ジェネラル・トレーニングのほうが同じバンドに必要な正解数が多く、目安ではバンド6.0にアカデミックは23問、ジェネラルは30問程度が必要です。</p></details>
+<p class="small">出典: IELTS公式サイト「IELTS scoring in detail」（ielts.org）、IDPの公開する換算表。素点とバンドの対応は公式が示す平均的な目安で、試験の回によって少し前後します。</p>
+</main>
+<footer class="site"><div class="in">
+<a href="about.html">運営者情報</a><a href="privacy.html">プライバシーポリシー・免責事項</a><a href="contact.html">お問い合わせ</a>
+<p>本サイトは個人が運営する非公式の学習ツールで、IELTSの運営団体とは関係ありません。IELTSはブリティッシュ・カウンシル、IDP、ケンブリッジ大学英語検定機構の登録商標です。</p>
+<p>&copy; 2026 IELTSスコアラボ</p>
+</div></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

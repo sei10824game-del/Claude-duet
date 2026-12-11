@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IELTSライティング語数カウンター（Task 1・Task 2タイマー付き）｜IELTSスコアラボ</title>
+<meta name="description" content="IELTSライティングの英文を貼り付けるだけで単語数を数える無料ツール。Task 1の150語、Task 2の250語に届いたかを表示し、20分・40分のタイマーも使えます。入力内容はブラウザ内だけに保存。">
+<link rel="canonical" href="https://sei10824game-del.github.io/ielts-tools/writing.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IELTSライティング語数カウンター（Task 1・Task 2タイマー付き）｜IELTSスコアラボ">
+<meta property="og:description" content="IELTSライティングの英文を貼り付けるだけで単語数を数える無料ツール。Task 1の150語、Task 2の250語に届いたかを表示し、20分・40分のタイマーも使えます。入力内容はブラウザ内だけに保存。">
+<meta property="og:url" content="https://sei10824game-del.github.io/ielts-tools/writing.html">
+<meta property="og:site_name" content="IELTSスコアラボ">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "IELTSライティング語数カウンター", "description": "英文の単語数を数えて最低語数の到達を表示", "url": "https://sei10824game-del.github.io/ielts-tools/writing.html", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://sei10824game-del.github.io/ielts-tools/index.html"}, {"@type": "ListItem", "position": 2, "name": "ライティング語数カウンター", "item": "https://sei10824game-del.github.io/ielts-tools/writing.html"}]}</script>
+</head>
+<body data-page="writing">
+<header class="site"><div class="in"><a class="logo" href="index.html">IELTSスコアラボ</a><nav><a href="index.html">スコア計算</a><a href="target.html">目標逆算</a><a href="writing.html">ライティング語数</a><a href="speaking.html">スピーキング練習</a><a href="guide/index.html">解説記事</a></nav></div></header>
+<main>
+<div class="crumb"><a href="index.html">ホーム</a> › ライティング語数カウンター</div>
+<h1>ライティング語数カウンター</h1>
+<p class="lead">英文を書くか貼り付けると、単語数を数えます。最低語数（Task 1は150語、Task 2は250語）までの残りと、時間配分の目安（20分・40分）のタイマーを表示します。</p>
+<div class="card">
+<div class="row"><label for="wTask" style="margin:0">課題</label><select id="wTask" style="width:auto"><option value="1">Task 1（150語・目安20分）</option><option value="2" selected>Task 2（250語・目安40分）</option></select></div>
+<p style="margin:10px 0"><span class="big" id="wCount">0</span> / <span id="wGoal">250</span> 語　<span id="wMsg"></span></p>
+<p class="small" id="wMeta"></p>
+<textarea id="wText" spellcheck="true" placeholder="Write or paste your essay here..."></textarea>
+<div class="row" style="margin-top:10px"><div class="timer" id="wTimer">40:00</div><button id="wStart">スタート</button><button class="sub" id="wReset">リセット</button><button class="sub" id="wClear">文章を消す</button></div>
+<p class="small">入力した文章はこの端末のブラウザ内にだけ保存され、サーバーには送られません。</p>
+</div>
+
+<h2>語数の数え方について</h2>
+<p>このツールは、スペースや記号で区切られた英単語のまとまりを1語として数えます。<code>don't</code> や <code>well-known</code> は1語、数字の <code>2024</code> も1語です。本番の採点で数字や略語がどう数えられるかは細かく公表されていないものもあるので、最低語数より少し多めを目安にすると安心です。</p>
+<p>詳しくは<a href="guide/writing-word-count.html">ライティングの語数ルール</a>へ。</p>
+</main>
+<footer class="site"><div class="in">
+<a href="about.html">運営者情報</a><a href="privacy.html">プライバシーポリシー・免責事項</a><a href="contact.html">お問い合わせ</a>
+<p>本サイトは個人が運営する非公式の学習ツールで、IELTSの運営団体とは関係ありません。IELTSはブリティッシュ・カウンシル、IDP、ケンブリッジ大学英語検定機構の登録商標です。</p>
+<p>&copy; 2026 IELTSスコアラボ</p>
+</div></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sei10824game-del.github.io/ielts-tools/sitemap.xml
