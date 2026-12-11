@@ -378,6 +378,8 @@ sm.append("</urlset>")
 write("sitemap.xml", "\n".join(sm) + "\n")
 write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
 write(".nojekyll", "")
+if C.get("search_console_file"):
+    write(C["search_console_file"], f"google-site-verification: {C['search_console_file']}")
 if C.get("adsense_client"):
     pub = C["adsense_client"].replace("ca-pub-", "pub-")
     write("ads.txt", f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n")
