@@ -27,9 +27,9 @@
 | affiliates | `[{"name":"サービス名","url":"アフィリエイトリンク","note":"一言"}]`（入れると「PR」付きの枠が自動で出る） |
 
 ## 公開（GitHub Pages・無料）
-1. GitHubで公開リポジトリ `ielts-tools` を作り、このフォルダを入れる
+1. GitHubでリポジトリ `Claude-duet`（現在は非公開）を Settings → General → Change visibility で公開にする
 2. Settings → Pages → Branch: `main` / フォルダ: `/docs`
-3. `https://sei10824game-del.github.io/ielts-tools/` で公開される
+3. `https://sei10824game-del.github.io/Claude-duet/` で公開される
 
 ## 収益化（本人の手続き）
 1. 運営者名とお問い合わせ先（Googleフォーム）を config.json に入れる
